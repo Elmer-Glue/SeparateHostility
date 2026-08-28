@@ -15,6 +15,7 @@
     <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
     <LangVersion>preview</LangVersion>
     <Nullable>enable</Nullable>
+    <ReleaseOutputDir>..\..\BepInEx\plugins\</ReleaseOutputDir>
   </PropertyGroup>
   <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
     <PlatformTarget>AnyCPU</PlatformTarget>
@@ -37,502 +38,502 @@
   </PropertyGroup>
   <ItemGroup>
     <Reference Include="0Harmony">
-      <HintPath>C:\Games\SPT\SPT 4 DEV\BepInEx\core\0Harmony.dll</HintPath>
+      <HintPath>C:\Games\SPT\SPT 41\SPT 41 Game\BepInEx\core\0Harmony.dll</HintPath>
     </Reference>
     <Reference Include="Accessibility">
-      <HintPath>C:\Games\SPT\SPT 4 DEV\EscapeFromTarkov_Data\Managed\Accessibility.dll</HintPath>
+      <HintPath>C:\Games\SPT\SPT 41\SPT 41 Game\EscapeFromTarkov_Data\Managed\Accessibility.dll</HintPath>
     </Reference>
     <Reference Include="AmplifyMotion">
-      <HintPath>C:\Games\SPT\SPT 4 DEV\EscapeFromTarkov_Data\Managed\AmplifyMotion.dll</HintPath>
+      <HintPath>C:\Games\SPT\SPT 41\SPT 41 Game\EscapeFromTarkov_Data\Managed\AmplifyMotion.dll</HintPath>
     </Reference>
     <Reference Include="AnimationSystem.Recording">
-      <HintPath>C:\Games\SPT\SPT 4 DEV\EscapeFromTarkov_Data\Managed\AnimationSystem.Recording.dll</HintPath>
+      <HintPath>C:\Games\SPT\SPT 41\SPT 41 Game\EscapeFromTarkov_Data\Managed\AnimationSystem.Recording.dll</HintPath>
     </Reference>
     <Reference Include="AnimationSystem.Types">
-      <HintPath>C:\Games\SPT\SPT 4 DEV\EscapeFromTarkov_Data\Managed\AnimationSystem.Types.dll</HintPath>
+      <HintPath>C:\Games\SPT\SPT 41\SPT 41 Game\EscapeFromTarkov_Data\Managed\AnimationSystem.Types.dll</HintPath>
     </Reference>
     <Reference Include="Assembly-CSharp">
-      <HintPath>C:\Games\SPT\SPT 4 DEV\EscapeFromTarkov_Data\Managed\Assembly-CSharp.dll</HintPath>
+      <HintPath>C:\Games\SPT\SPT 41\SPT 41 Game\EscapeFromTarkov_Data\Managed\Assembly-CSharp.dll</HintPath>
     </Reference>
     <Reference Include="Assembly-CSharp-firstpass">
-      <HintPath>C:\Games\SPT\SPT 4 DEV\EscapeFromTarkov_Data\Managed\Assembly-CSharp-firstpass.dll</HintPath>
+      <HintPath>C:\Games\SPT\SPT 41\SPT 41 Game\EscapeFromTarkov_Data\Managed\Assembly-CSharp-firstpass.dll</HintPath>
     </Reference>
     <Reference Include="Autodesk.Fbx">
-      <HintPath>C:\Games\SPT\SPT 4 DEV\EscapeFromTarkov_Data\Managed\Autodesk.Fbx.dll</HintPath>
+      <HintPath>C:\Games\SPT\SPT 41\SPT 41 Game\EscapeFromTarkov_Data\Managed\Autodesk.Fbx.dll</HintPath>
     </Reference>
     <Reference Include="BepInEx">
-      <HintPath>C:\Games\SPT\SPT 4 DEV\BepInEx\core\BepInEx.dll</HintPath>
+      <HintPath>C:\Games\SPT\SPT 41\SPT 41 Game\BepInEx\core\BepInEx.dll</HintPath>
     </Reference>
     <Reference Include="bsg.componentace.compression.libs.zlib">
-      <HintPath>C:\Games\SPT\SPT 4 DEV\EscapeFromTarkov_Data\Managed\bsg.componentace.compression.libs.zlib.dll</HintPath>
+      <HintPath>C:\Games\SPT\SPT 41\SPT 41 Game\EscapeFromTarkov_Data\Managed\bsg.componentace.compression.libs.zlib.dll</HintPath>
     </Reference>
     <Reference Include="bsg.console.core">
-      <HintPath>C:\Games\SPT\SPT 4 DEV\EscapeFromTarkov_Data\Managed\bsg.console.core.dll</HintPath>
+      <HintPath>C:\Games\SPT\SPT 41\SPT 41 Game\EscapeFromTarkov_Data\Managed\bsg.console.core.dll</HintPath>
     </Reference>
     <Reference Include="bsg.microsoft.extensions.objectpool">
-      <HintPath>C:\Games\SPT\SPT 4 DEV\EscapeFromTarkov_Data\Managed\bsg.microsoft.extensions.objectpool.dll</HintPath>
+      <HintPath>C:\Games\SPT\SPT 41\SPT 41 Game\EscapeFromTarkov_Data\Managed\bsg.microsoft.extensions.objectpool.dll</HintPath>
     </Reference>
     <Reference Include="bsg.system.buffers">
-      <HintPath>C:\Games\SPT\SPT 4 DEV\EscapeFromTarkov_Data\Managed\bsg.system.buffers.dll</HintPath>
+      <HintPath>C:\Games\SPT\SPT 41\SPT 41 Game\EscapeFromTarkov_Data\Managed\bsg.system.buffers.dll</HintPath>
     </Reference>
     <Reference Include="BSG.Unity.Wires">
-      <HintPath>C:\Games\SPT\SPT 4 DEV\EscapeFromTarkov_Data\Managed\BSG.Unity.Wires.dll</HintPath>
+      <HintPath>C:\Games\SPT\SPT 41\SPT 41 Game\EscapeFromTarkov_Data\Managed\BSG.Unity.Wires.dll</HintPath>
     </Reference>
     <Reference Include="Cinemachine">
-      <HintPath>C:\Games\SPT\SPT 4 DEV\EscapeFromTarkov_Data\Managed\Cinemachine.dll</HintPath>
+      <HintPath>C:\Games\SPT\SPT 41\SPT 41 Game\EscapeFromTarkov_Data\Managed\Cinemachine.dll</HintPath>
     </Reference>
     <Reference Include="Coffee.SoftMaskForUGUI">
-      <HintPath>C:\Games\SPT\SPT 4 DEV\EscapeFromTarkov_Data\Managed\Coffee.SoftMaskForUGUI.dll</HintPath>
+      <HintPath>C:\Games\SPT\SPT 41\SPT 41 Game\EscapeFromTarkov_Data\Managed\Coffee.SoftMaskForUGUI.dll</HintPath>
     </Reference>
     <Reference Include="com.nvidia.reflex.Runtime">
-      <HintPath>C:\Games\SPT\SPT 4 DEV\EscapeFromTarkov_Data\Managed\com.nvidia.reflex.Runtime.dll</HintPath>
+      <HintPath>C:\Games\SPT\SPT 41\SPT 41 Game\EscapeFromTarkov_Data\Managed\com.nvidia.reflex.Runtime.dll</HintPath>
     </Reference>
     <Reference Include="Comfort">
-      <HintPath>C:\Games\SPT\SPT 4 DEV\EscapeFromTarkov_Data\Managed\Comfort.dll</HintPath>
+      <HintPath>C:\Games\SPT\SPT 41\SPT 41 Game\EscapeFromTarkov_Data\Managed\Comfort.dll</HintPath>
     </Reference>
     <Reference Include="Comfort.Unity">
-      <HintPath>C:\Games\SPT\SPT 4 DEV\EscapeFromTarkov_Data\Managed\Comfort.Unity.dll</HintPath>
+      <HintPath>C:\Games\SPT\SPT 41\SPT 41 Game\EscapeFromTarkov_Data\Managed\Comfort.Unity.dll</HintPath>
     </Reference>
     <Reference Include="CommonExtensions">
-      <HintPath>C:\Games\SPT\SPT 4 DEV\EscapeFromTarkov_Data\Managed\CommonExtensions.dll</HintPath>
+      <HintPath>C:\Games\SPT\SPT 41\SPT 41 Game\EscapeFromTarkov_Data\Managed\CommonExtensions.dll</HintPath>
     </Reference>
     <Reference Include="DissonanceVoip">
-      <HintPath>C:\Games\SPT\SPT 4 DEV\EscapeFromTarkov_Data\Managed\DissonanceVoip.dll</HintPath>
+      <HintPath>C:\Games\SPT\SPT 41\SPT 41 Game\EscapeFromTarkov_Data\Managed\DissonanceVoip.dll</HintPath>
     </Reference>
     <Reference Include="DOTween">
-      <HintPath>C:\Games\SPT\SPT 4 DEV\EscapeFromTarkov_Data\Managed\DOTween.dll</HintPath>
+      <HintPath>C:\Games\SPT\SPT 41\SPT 41 Game\EscapeFromTarkov_Data\Managed\DOTween.dll</HintPath>
     </Reference>
     <Reference Include="DOTween.Modules">
-      <HintPath>C:\Games\SPT\SPT 4 DEV\EscapeFromTarkov_Data\Managed\DOTween.Modules.dll</HintPath>
+      <HintPath>C:\Games\SPT\SPT 41\SPT 41 Game\EscapeFromTarkov_Data\Managed\DOTween.Modules.dll</HintPath>
     </Reference>
     <Reference Include="FbxBuildTestAssets">
-      <HintPath>C:\Games\SPT\SPT 4 DEV\EscapeFromTarkov_Data\Managed\FbxBuildTestAssets.dll</HintPath>
+      <HintPath>C:\Games\SPT\SPT 41\SPT 41 Game\EscapeFromTarkov_Data\Managed\FbxBuildTestAssets.dll</HintPath>
     </Reference>
     <Reference Include="FilesChecker">
-      <HintPath>C:\Games\SPT\SPT 4 DEV\EscapeFromTarkov_Data\Managed\FilesChecker.dll</HintPath>
+      <HintPath>C:\Games\SPT\SPT 41\SPT 41 Game\EscapeFromTarkov_Data\Managed\FilesChecker.dll</HintPath>
     </Reference>
     <Reference Include="ItemComponent.Types">
-      <HintPath>C:\Games\SPT\SPT 4 DEV\EscapeFromTarkov_Data\Managed\ItemComponent.Types.dll</HintPath>
+      <HintPath>C:\Games\SPT\SPT 41\SPT 41 Game\EscapeFromTarkov_Data\Managed\ItemComponent.Types.dll</HintPath>
     </Reference>
     <Reference Include="ItemTemplate.Types">
-      <HintPath>C:\Games\SPT\SPT 4 DEV\EscapeFromTarkov_Data\Managed\ItemTemplate.Types.dll</HintPath>
+      <HintPath>C:\Games\SPT\SPT 41\SPT 41 Game\EscapeFromTarkov_Data\Managed\ItemTemplate.Types.dll</HintPath>
     </Reference>
     <Reference Include="JBooth.MicroSplat.Core">
-      <HintPath>C:\Games\SPT\SPT 4 DEV\EscapeFromTarkov_Data\Managed\JBooth.MicroSplat.Core.dll</HintPath>
+      <HintPath>C:\Games\SPT\SPT 41\SPT 41 Game\EscapeFromTarkov_Data\Managed\JBooth.MicroSplat.Core.dll</HintPath>
     </Reference>
     <Reference Include="kcp">
-      <HintPath>C:\Games\SPT\SPT 4 DEV\EscapeFromTarkov_Data\Managed\kcp.dll</HintPath>
+      <HintPath>C:\Games\SPT\SPT 41\SPT 41 Game\EscapeFromTarkov_Data\Managed\kcp.dll</HintPath>
     </Reference>
     <Reference Include="LibraryLoaderUtility">
-      <HintPath>C:\Games\SPT\SPT 4 DEV\EscapeFromTarkov_Data\Managed\LibraryLoaderUtility.dll</HintPath>
+      <HintPath>C:\Games\SPT\SPT 41\SPT 41 Game\EscapeFromTarkov_Data\Managed\LibraryLoaderUtility.dll</HintPath>
     </Reference>
     <Reference Include="Meta.XR.Audio">
-      <HintPath>C:\Games\SPT\SPT 4 DEV\EscapeFromTarkov_Data\Managed\Meta.XR.Audio.dll</HintPath>
+      <HintPath>C:\Games\SPT\SPT 41\SPT 41 Game\EscapeFromTarkov_Data\Managed\Meta.XR.Audio.dll</HintPath>
     </Reference>
     <Reference Include="Microsoft.CSharp">
-      <HintPath>C:\Games\SPT\SPT 4 DEV\EscapeFromTarkov_Data\Managed\Microsoft.CSharp.dll</HintPath>
+      <HintPath>C:\Games\SPT\SPT 41\SPT 41 Game\EscapeFromTarkov_Data\Managed\Microsoft.CSharp.dll</HintPath>
     </Reference>
     <Reference Include="Mono.Data.Sqlite">
-      <HintPath>C:\Games\SPT\SPT 4 DEV\EscapeFromTarkov_Data\Managed\Mono.Data.Sqlite.dll</HintPath>
+      <HintPath>C:\Games\SPT\SPT 41\SPT 41 Game\EscapeFromTarkov_Data\Managed\Mono.Data.Sqlite.dll</HintPath>
     </Reference>
     <Reference Include="Mono.Posix">
-      <HintPath>C:\Games\SPT\SPT 4 DEV\EscapeFromTarkov_Data\Managed\Mono.Posix.dll</HintPath>
+      <HintPath>C:\Games\SPT\SPT 41\SPT 41 Game\EscapeFromTarkov_Data\Managed\Mono.Posix.dll</HintPath>
     </Reference>
     <Reference Include="Mono.Security">
-      <HintPath>C:\Games\SPT\SPT 4 DEV\EscapeFromTarkov_Data\Managed\Mono.Security.dll</HintPath>
+      <HintPath>C:\Games\SPT\SPT 41\SPT 41 Game\EscapeFromTarkov_Data\Managed\Mono.Security.dll</HintPath>
     </Reference>
     <Reference Include="Mono.WebBrowser">
-      <HintPath>C:\Games\SPT\SPT 4 DEV\EscapeFromTarkov_Data\Managed\Mono.WebBrowser.dll</HintPath>
+      <HintPath>C:\Games\SPT\SPT 41\SPT 41 Game\EscapeFromTarkov_Data\Managed\Mono.WebBrowser.dll</HintPath>
     </Reference>
     <Reference Include="mscorlib">
-      <HintPath>C:\Games\SPT\SPT 4 DEV\EscapeFromTarkov_Data\Managed\mscorlib.dll</HintPath>
+      <HintPath>C:\Games\SPT\SPT 41\SPT 41 Game\EscapeFromTarkov_Data\Managed\mscorlib.dll</HintPath>
     </Reference>
     <Reference Include="netstandard">
-      <HintPath>C:\Games\SPT\SPT 4 DEV\EscapeFromTarkov_Data\Managed\netstandard.dll</HintPath>
+      <HintPath>C:\Games\SPT\SPT 41\SPT 41 Game\EscapeFromTarkov_Data\Managed\netstandard.dll</HintPath>
     </Reference>
     <Reference Include="Newtonsoft.Json">
-      <HintPath>C:\Games\SPT\SPT 4 DEV\EscapeFromTarkov_Data\Managed\Newtonsoft.Json.dll</HintPath>
+      <HintPath>C:\Games\SPT\SPT 41\SPT 41 Game\EscapeFromTarkov_Data\Managed\Newtonsoft.Json.dll</HintPath>
     </Reference>
     <Reference Include="Newtonsoft.Json.UnityConverters">
-      <HintPath>C:\Games\SPT\SPT 4 DEV\EscapeFromTarkov_Data\Managed\Newtonsoft.Json.UnityConverters.dll</HintPath>
+      <HintPath>C:\Games\SPT\SPT 41\SPT 41 Game\EscapeFromTarkov_Data\Managed\Newtonsoft.Json.UnityConverters.dll</HintPath>
     </Reference>
     <Reference Include="NLog">
-      <HintPath>C:\Games\SPT\SPT 4 DEV\EscapeFromTarkov_Data\Managed\NLog.dll</HintPath>
+      <HintPath>C:\Games\SPT\SPT 41\SPT 41 Game\EscapeFromTarkov_Data\Managed\NLog.dll</HintPath>
     </Reference>
     <Reference Include="Novell.Directory.Ldap">
-      <HintPath>C:\Games\SPT\SPT 4 DEV\EscapeFromTarkov_Data\Managed\Novell.Directory.Ldap.dll</HintPath>
+      <HintPath>C:\Games\SPT\SPT 41\SPT 41 Game\EscapeFromTarkov_Data\Managed\Novell.Directory.Ldap.dll</HintPath>
     </Reference>
     <Reference Include="Sirenix.OdinInspector.Attributes">
-      <HintPath>C:\Games\SPT\SPT 4 DEV\EscapeFromTarkov_Data\Managed\Sirenix.OdinInspector.Attributes.dll</HintPath>
+      <HintPath>C:\Games\SPT\SPT 41\SPT 41 Game\EscapeFromTarkov_Data\Managed\Sirenix.OdinInspector.Attributes.dll</HintPath>
     </Reference>
     <Reference Include="Sirenix.Serialization">
-      <HintPath>C:\Games\SPT\SPT 4 DEV\EscapeFromTarkov_Data\Managed\Sirenix.Serialization.dll</HintPath>
+      <HintPath>C:\Games\SPT\SPT 41\SPT 41 Game\EscapeFromTarkov_Data\Managed\Sirenix.Serialization.dll</HintPath>
     </Reference>
     <Reference Include="Sirenix.Serialization.Config">
-      <HintPath>C:\Games\SPT\SPT 4 DEV\EscapeFromTarkov_Data\Managed\Sirenix.Serialization.Config.dll</HintPath>
+      <HintPath>C:\Games\SPT\SPT 41\SPT 41 Game\EscapeFromTarkov_Data\Managed\Sirenix.Serialization.Config.dll</HintPath>
     </Reference>
     <Reference Include="Sirenix.Utilities">
-      <HintPath>C:\Games\SPT\SPT 4 DEV\EscapeFromTarkov_Data\Managed\Sirenix.Utilities.dll</HintPath>
+      <HintPath>C:\Games\SPT\SPT 41\SPT 41 Game\EscapeFromTarkov_Data\Managed\Sirenix.Utilities.dll</HintPath>
     </Reference>
     <Reference Include="spt-reflection">
-      <HintPath>C:\Games\SPT\SPT 4 DEV\BepInEx\plugins\spt\spt-reflection.dll</HintPath>
+      <HintPath>C:\Games\SPT\SPT 41\SPT 41 Game\BepInEx\plugins\spt\spt-reflection.dll</HintPath>
     </Reference>
     <Reference Include="System" />
     <Reference Include="System.ComponentModel.Composition">
-      <HintPath>C:\Games\SPT\SPT 4 DEV\EscapeFromTarkov_Data\Managed\System.ComponentModel.Composition.dll</HintPath>
+      <HintPath>C:\Games\SPT\SPT 41\SPT 41 Game\EscapeFromTarkov_Data\Managed\System.ComponentModel.Composition.dll</HintPath>
     </Reference>
     <Reference Include="System.ComponentModel.DataAnnotations">
-      <HintPath>C:\Games\SPT\SPT 4 DEV\EscapeFromTarkov_Data\Managed\System.ComponentModel.DataAnnotations.dll</HintPath>
+      <HintPath>C:\Games\SPT\SPT 41\SPT 41 Game\EscapeFromTarkov_Data\Managed\System.ComponentModel.DataAnnotations.dll</HintPath>
     </Reference>
     <Reference Include="System.Configuration">
-      <HintPath>C:\Games\SPT\SPT 4 DEV\EscapeFromTarkov_Data\Managed\System.Configuration.dll</HintPath>
+      <HintPath>C:\Games\SPT\SPT 41\SPT 41 Game\EscapeFromTarkov_Data\Managed\System.Configuration.dll</HintPath>
     </Reference>
     <Reference Include="System.Core" />
     <Reference Include="System.Data">
-      <HintPath>C:\Games\SPT\SPT 4 DEV\EscapeFromTarkov_Data\Managed\System.Data.dll</HintPath>
+      <HintPath>C:\Games\SPT\SPT 41\SPT 41 Game\EscapeFromTarkov_Data\Managed\System.Data.dll</HintPath>
     </Reference>
     <Reference Include="System.Data.DataSetExtensions">
-      <HintPath>C:\Games\SPT\SPT 4 DEV\EscapeFromTarkov_Data\Managed\System.Data.DataSetExtensions.dll</HintPath>
+      <HintPath>C:\Games\SPT\SPT 41\SPT 41 Game\EscapeFromTarkov_Data\Managed\System.Data.DataSetExtensions.dll</HintPath>
     </Reference>
     <Reference Include="System.Design">
-      <HintPath>C:\Games\SPT\SPT 4 DEV\EscapeFromTarkov_Data\Managed\System.Design.dll</HintPath>
+      <HintPath>C:\Games\SPT\SPT 41\SPT 41 Game\EscapeFromTarkov_Data\Managed\System.Design.dll</HintPath>
     </Reference>
     <Reference Include="System.DirectoryServices">
-      <HintPath>C:\Games\SPT\SPT 4 DEV\EscapeFromTarkov_Data\Managed\System.DirectoryServices.dll</HintPath>
+      <HintPath>C:\Games\SPT\SPT 41\SPT 41 Game\EscapeFromTarkov_Data\Managed\System.DirectoryServices.dll</HintPath>
     </Reference>
     <Reference Include="System.Drawing">
-      <HintPath>C:\Games\SPT\SPT 4 DEV\EscapeFromTarkov_Data\Managed\System.Drawing.dll</HintPath>
+      <HintPath>C:\Games\SPT\SPT 41\SPT 41 Game\EscapeFromTarkov_Data\Managed\System.Drawing.dll</HintPath>
     </Reference>
     <Reference Include="System.Drawing.Design">
-      <HintPath>C:\Games\SPT\SPT 4 DEV\EscapeFromTarkov_Data\Managed\System.Drawing.Design.dll</HintPath>
+      <HintPath>C:\Games\SPT\SPT 41\SPT 41 Game\EscapeFromTarkov_Data\Managed\System.Drawing.Design.dll</HintPath>
     </Reference>
     <Reference Include="System.EnterpriseServices">
-      <HintPath>C:\Games\SPT\SPT 4 DEV\EscapeFromTarkov_Data\Managed\System.EnterpriseServices.dll</HintPath>
+      <HintPath>C:\Games\SPT\SPT 41\SPT 41 Game\EscapeFromTarkov_Data\Managed\System.EnterpriseServices.dll</HintPath>
     </Reference>
     <Reference Include="System.IO.Compression">
-      <HintPath>C:\Games\SPT\SPT 4 DEV\EscapeFromTarkov_Data\Managed\System.IO.Compression.dll</HintPath>
+      <HintPath>C:\Games\SPT\SPT 41\SPT 41 Game\EscapeFromTarkov_Data\Managed\System.IO.Compression.dll</HintPath>
     </Reference>
     <Reference Include="System.IO.Compression.FileSystem">
-      <HintPath>C:\Games\SPT\SPT 4 DEV\EscapeFromTarkov_Data\Managed\System.IO.Compression.FileSystem.dll</HintPath>
+      <HintPath>C:\Games\SPT\SPT 41\SPT 41 Game\EscapeFromTarkov_Data\Managed\System.IO.Compression.FileSystem.dll</HintPath>
     </Reference>
     <Reference Include="System.Net.Http">
-      <HintPath>C:\Games\SPT\SPT 4 DEV\EscapeFromTarkov_Data\Managed\System.Net.Http.dll</HintPath>
+      <HintPath>C:\Games\SPT\SPT 41\SPT 41 Game\EscapeFromTarkov_Data\Managed\System.Net.Http.dll</HintPath>
     </Reference>
     <Reference Include="System.Numerics">
-      <HintPath>C:\Games\SPT\SPT 4 DEV\EscapeFromTarkov_Data\Managed\System.Numerics.dll</HintPath>
+      <HintPath>C:\Games\SPT\SPT 41\SPT 41 Game\EscapeFromTarkov_Data\Managed\System.Numerics.dll</HintPath>
     </Reference>
     <Reference Include="System.Runtime">
-      <HintPath>C:\Games\SPT\SPT 4 DEV\EscapeFromTarkov_Data\Managed\System.Runtime.dll</HintPath>
+      <HintPath>C:\Games\SPT\SPT 41\SPT 41 Game\EscapeFromTarkov_Data\Managed\System.Runtime.dll</HintPath>
     </Reference>
     <Reference Include="System.Runtime.CompilerServices.Unsafe">
-      <HintPath>C:\Games\SPT\SPT 4 DEV\EscapeFromTarkov_Data\Managed\System.Runtime.CompilerServices.Unsafe.dll</HintPath>
+      <HintPath>C:\Games\SPT\SPT 41\SPT 41 Game\EscapeFromTarkov_Data\Managed\System.Runtime.CompilerServices.Unsafe.dll</HintPath>
     </Reference>
     <Reference Include="System.Runtime.Serialization">
-      <HintPath>C:\Games\SPT\SPT 4 DEV\EscapeFromTarkov_Data\Managed\System.Runtime.Serialization.dll</HintPath>
+      <HintPath>C:\Games\SPT\SPT 41\SPT 41 Game\EscapeFromTarkov_Data\Managed\System.Runtime.Serialization.dll</HintPath>
     </Reference>
     <Reference Include="System.Runtime.Serialization.Formatters.Soap">
-      <HintPath>C:\Games\SPT\SPT 4 DEV\EscapeFromTarkov_Data\Managed\System.Runtime.Serialization.Formatters.Soap.dll</HintPath>
+      <HintPath>C:\Games\SPT\SPT 41\SPT 41 Game\EscapeFromTarkov_Data\Managed\System.Runtime.Serialization.Formatters.Soap.dll</HintPath>
     </Reference>
     <Reference Include="System.Security">
-      <HintPath>C:\Games\SPT\SPT 4 DEV\EscapeFromTarkov_Data\Managed\System.Security.dll</HintPath>
+      <HintPath>C:\Games\SPT\SPT 41\SPT 41 Game\EscapeFromTarkov_Data\Managed\System.Security.dll</HintPath>
     </Reference>
     <Reference Include="System.ServiceModel.Internals">
-      <HintPath>C:\Games\SPT\SPT 4 DEV\EscapeFromTarkov_Data\Managed\System.ServiceModel.Internals.dll</HintPath>
+      <HintPath>C:\Games\SPT\SPT 41\SPT 41 Game\EscapeFromTarkov_Data\Managed\System.ServiceModel.Internals.dll</HintPath>
     </Reference>
     <Reference Include="System.Transactions">
-      <HintPath>C:\Games\SPT\SPT 4 DEV\EscapeFromTarkov_Data\Managed\System.Transactions.dll</HintPath>
+      <HintPath>C:\Games\SPT\SPT 41\SPT 41 Game\EscapeFromTarkov_Data\Managed\System.Transactions.dll</HintPath>
     </Reference>
     <Reference Include="System.Web">
-      <HintPath>C:\Games\SPT\SPT 4 DEV\EscapeFromTarkov_Data\Managed\System.Web.dll</HintPath>
+      <HintPath>C:\Games\SPT\SPT 41\SPT 41 Game\EscapeFromTarkov_Data\Managed\System.Web.dll</HintPath>
     </Reference>
     <Reference Include="System.Web.ApplicationServices">
-      <HintPath>C:\Games\SPT\SPT 4 DEV\EscapeFromTarkov_Data\Managed\System.Web.ApplicationServices.dll</HintPath>
+      <HintPath>C:\Games\SPT\SPT 41\SPT 41 Game\EscapeFromTarkov_Data\Managed\System.Web.ApplicationServices.dll</HintPath>
     </Reference>
     <Reference Include="System.Web.Services">
-      <HintPath>C:\Games\SPT\SPT 4 DEV\EscapeFromTarkov_Data\Managed\System.Web.Services.dll</HintPath>
+      <HintPath>C:\Games\SPT\SPT 41\SPT 41 Game\EscapeFromTarkov_Data\Managed\System.Web.Services.dll</HintPath>
     </Reference>
     <Reference Include="System.Windows.Forms">
-      <HintPath>C:\Games\SPT\SPT 4 DEV\EscapeFromTarkov_Data\Managed\System.Windows.Forms.dll</HintPath>
+      <HintPath>C:\Games\SPT\SPT 41\SPT 41 Game\EscapeFromTarkov_Data\Managed\System.Windows.Forms.dll</HintPath>
     </Reference>
     <Reference Include="System.Xml" />
     <Reference Include="System.Xml.Linq">
-      <HintPath>C:\Games\SPT\SPT 4 DEV\EscapeFromTarkov_Data\Managed\System.Xml.Linq.dll</HintPath>
+      <HintPath>C:\Games\SPT\SPT 41\SPT 41 Game\EscapeFromTarkov_Data\Managed\System.Xml.Linq.dll</HintPath>
     </Reference>
     <Reference Include="uLipSync.Runtime">
-      <HintPath>C:\Games\SPT\SPT 4 DEV\EscapeFromTarkov_Data\Managed\uLipSync.Runtime.dll</HintPath>
+      <HintPath>C:\Games\SPT\SPT 41\SPT 41 Game\EscapeFromTarkov_Data\Managed\uLipSync.Runtime.dll</HintPath>
     </Reference>
     <Reference Include="Unity.AI.Navigation">
-      <HintPath>C:\Games\SPT\SPT 4 DEV\EscapeFromTarkov_Data\Managed\Unity.AI.Navigation.dll</HintPath>
+      <HintPath>C:\Games\SPT\SPT 41\SPT 41 Game\EscapeFromTarkov_Data\Managed\Unity.AI.Navigation.dll</HintPath>
     </Reference>
     <Reference Include="Unity.Burst">
-      <HintPath>C:\Games\SPT\SPT 4 DEV\EscapeFromTarkov_Data\Managed\Unity.Burst.dll</HintPath>
+      <HintPath>C:\Games\SPT\SPT 41\SPT 41 Game\EscapeFromTarkov_Data\Managed\Unity.Burst.dll</HintPath>
     </Reference>
     <Reference Include="Unity.Burst.Unsafe">
-      <HintPath>C:\Games\SPT\SPT 4 DEV\EscapeFromTarkov_Data\Managed\Unity.Burst.Unsafe.dll</HintPath>
+      <HintPath>C:\Games\SPT\SPT 41\SPT 41 Game\EscapeFromTarkov_Data\Managed\Unity.Burst.Unsafe.dll</HintPath>
     </Reference>
     <Reference Include="Unity.Collections">
-      <HintPath>C:\Games\SPT\SPT 4 DEV\EscapeFromTarkov_Data\Managed\Unity.Collections.dll</HintPath>
+      <HintPath>C:\Games\SPT\SPT 41\SPT 41 Game\EscapeFromTarkov_Data\Managed\Unity.Collections.dll</HintPath>
     </Reference>
     <Reference Include="Unity.Collections.LowLevel.ILSupport">
-      <HintPath>C:\Games\SPT\SPT 4 DEV\EscapeFromTarkov_Data\Managed\Unity.Collections.LowLevel.ILSupport.dll</HintPath>
+      <HintPath>C:\Games\SPT\SPT 41\SPT 41 Game\EscapeFromTarkov_Data\Managed\Unity.Collections.LowLevel.ILSupport.dll</HintPath>
     </Reference>
     <Reference Include="Unity.Formats.Fbx.Runtime">
-      <HintPath>C:\Games\SPT\SPT 4 DEV\EscapeFromTarkov_Data\Managed\Unity.Formats.Fbx.Runtime.dll</HintPath>
+      <HintPath>C:\Games\SPT\SPT 41\SPT 41 Game\EscapeFromTarkov_Data\Managed\Unity.Formats.Fbx.Runtime.dll</HintPath>
     </Reference>
     <Reference Include="Unity.Mathematics">
-      <HintPath>C:\Games\SPT\SPT 4 DEV\EscapeFromTarkov_Data\Managed\Unity.Mathematics.dll</HintPath>
+      <HintPath>C:\Games\SPT\SPT 41\SPT 41 Game\EscapeFromTarkov_Data\Managed\Unity.Mathematics.dll</HintPath>
     </Reference>
     <Reference Include="Unity.MemoryProfiler">
-      <HintPath>C:\Games\SPT\SPT 4 DEV\EscapeFromTarkov_Data\Managed\Unity.MemoryProfiler.dll</HintPath>
+      <HintPath>C:\Games\SPT\SPT 41\SPT 41 Game\EscapeFromTarkov_Data\Managed\Unity.MemoryProfiler.dll</HintPath>
     </Reference>
     <Reference Include="Unity.PlayableGraphVisualizer">
-      <HintPath>C:\Games\SPT\SPT 4 DEV\EscapeFromTarkov_Data\Managed\Unity.PlayableGraphVisualizer.dll</HintPath>
+      <HintPath>C:\Games\SPT\SPT 41\SPT 41 Game\EscapeFromTarkov_Data\Managed\Unity.PlayableGraphVisualizer.dll</HintPath>
     </Reference>
     <Reference Include="Unity.Postprocessing.Runtime">
-      <HintPath>C:\Games\SPT\SPT 4 DEV\EscapeFromTarkov_Data\Managed\Unity.Postprocessing.Runtime.dll</HintPath>
+      <HintPath>C:\Games\SPT\SPT 41\SPT 41 Game\EscapeFromTarkov_Data\Managed\Unity.Postprocessing.Runtime.dll</HintPath>
     </Reference>
     <Reference Include="Unity.ProBuilder">
-      <HintPath>C:\Games\SPT\SPT 4 DEV\EscapeFromTarkov_Data\Managed\Unity.ProBuilder.dll</HintPath>
+      <HintPath>C:\Games\SPT\SPT 41\SPT 41 Game\EscapeFromTarkov_Data\Managed\Unity.ProBuilder.dll</HintPath>
     </Reference>
     <Reference Include="Unity.ProBuilder.Csg">
-      <HintPath>C:\Games\SPT\SPT 4 DEV\EscapeFromTarkov_Data\Managed\Unity.ProBuilder.Csg.dll</HintPath>
+      <HintPath>C:\Games\SPT\SPT 41\SPT 41 Game\EscapeFromTarkov_Data\Managed\Unity.ProBuilder.Csg.dll</HintPath>
     </Reference>
     <Reference Include="Unity.ProBuilder.KdTree">
-      <HintPath>C:\Games\SPT\SPT 4 DEV\EscapeFromTarkov_Data\Managed\Unity.ProBuilder.KdTree.dll</HintPath>
+      <HintPath>C:\Games\SPT\SPT 41\SPT 41 Game\EscapeFromTarkov_Data\Managed\Unity.ProBuilder.KdTree.dll</HintPath>
     </Reference>
     <Reference Include="Unity.ProBuilder.Poly2Tri">
-      <HintPath>C:\Games\SPT\SPT 4 DEV\EscapeFromTarkov_Data\Managed\Unity.ProBuilder.Poly2Tri.dll</HintPath>
+      <HintPath>C:\Games\SPT\SPT 41\SPT 41 Game\EscapeFromTarkov_Data\Managed\Unity.ProBuilder.Poly2Tri.dll</HintPath>
     </Reference>
     <Reference Include="Unity.ProBuilder.Stl">
-      <HintPath>C:\Games\SPT\SPT 4 DEV\EscapeFromTarkov_Data\Managed\Unity.ProBuilder.Stl.dll</HintPath>
+      <HintPath>C:\Games\SPT\SPT 41\SPT 41 Game\EscapeFromTarkov_Data\Managed\Unity.ProBuilder.Stl.dll</HintPath>
     </Reference>
     <Reference Include="Unity.Recorder">
-      <HintPath>C:\Games\SPT\SPT 4 DEV\EscapeFromTarkov_Data\Managed\Unity.Recorder.dll</HintPath>
+      <HintPath>C:\Games\SPT\SPT 41\SPT 41 Game\EscapeFromTarkov_Data\Managed\Unity.Recorder.dll</HintPath>
     </Reference>
     <Reference Include="Unity.Recorder.Base">
-      <HintPath>C:\Games\SPT\SPT 4 DEV\EscapeFromTarkov_Data\Managed\Unity.Recorder.Base.dll</HintPath>
+      <HintPath>C:\Games\SPT\SPT 41\SPT 41 Game\EscapeFromTarkov_Data\Managed\Unity.Recorder.Base.dll</HintPath>
     </Reference>
     <Reference Include="Unity.ScriptableBuildPipeline">
-      <HintPath>C:\Games\SPT\SPT 4 DEV\EscapeFromTarkov_Data\Managed\Unity.ScriptableBuildPipeline.dll</HintPath>
+      <HintPath>C:\Games\SPT\SPT 41\SPT 41 Game\EscapeFromTarkov_Data\Managed\Unity.ScriptableBuildPipeline.dll</HintPath>
     </Reference>
     <Reference Include="Unity.TextMeshPro">
-      <HintPath>C:\Games\SPT\SPT 4 DEV\EscapeFromTarkov_Data\Managed\Unity.TextMeshPro.dll</HintPath>
+      <HintPath>C:\Games\SPT\SPT 41\SPT 41 Game\EscapeFromTarkov_Data\Managed\Unity.TextMeshPro.dll</HintPath>
     </Reference>
     <Reference Include="Unity.Timeline">
-      <HintPath>C:\Games\SPT\SPT 4 DEV\EscapeFromTarkov_Data\Managed\Unity.Timeline.dll</HintPath>
+      <HintPath>C:\Games\SPT\SPT 41\SPT 41 Game\EscapeFromTarkov_Data\Managed\Unity.Timeline.dll</HintPath>
     </Reference>
     <Reference Include="UnityEngine">
-      <HintPath>C:\Games\SPT\SPT 4 DEV\EscapeFromTarkov_Data\Managed\UnityEngine.dll</HintPath>
+      <HintPath>C:\Games\SPT\SPT 41\SPT 41 Game\EscapeFromTarkov_Data\Managed\UnityEngine.dll</HintPath>
     </Reference>
     <Reference Include="UnityEngine.AccessibilityModule">
-      <HintPath>C:\Games\SPT\SPT 4 DEV\EscapeFromTarkov_Data\Managed\UnityEngine.AccessibilityModule.dll</HintPath>
+      <HintPath>C:\Games\SPT\SPT 41\SPT 41 Game\EscapeFromTarkov_Data\Managed\UnityEngine.AccessibilityModule.dll</HintPath>
     </Reference>
     <Reference Include="UnityEngine.AIModule">
-      <HintPath>C:\Games\SPT\SPT 4 DEV\EscapeFromTarkov_Data\Managed\UnityEngine.AIModule.dll</HintPath>
+      <HintPath>C:\Games\SPT\SPT 41\SPT 41 Game\EscapeFromTarkov_Data\Managed\UnityEngine.AIModule.dll</HintPath>
     </Reference>
     <Reference Include="UnityEngine.AndroidJNIModule">
-      <HintPath>C:\Games\SPT\SPT 4 DEV\EscapeFromTarkov_Data\Managed\UnityEngine.AndroidJNIModule.dll</HintPath>
+      <HintPath>C:\Games\SPT\SPT 41\SPT 41 Game\EscapeFromTarkov_Data\Managed\UnityEngine.AndroidJNIModule.dll</HintPath>
     </Reference>
     <Reference Include="UnityEngine.AnimationModule">
-      <HintPath>C:\Games\SPT\SPT 4 DEV\EscapeFromTarkov_Data\Managed\UnityEngine.AnimationModule.dll</HintPath>
+      <HintPath>C:\Games\SPT\SPT 41\SPT 41 Game\EscapeFromTarkov_Data\Managed\UnityEngine.AnimationModule.dll</HintPath>
     </Reference>
     <Reference Include="UnityEngine.ARModule">
-      <HintPath>C:\Games\SPT\SPT 4 DEV\EscapeFromTarkov_Data\Managed\UnityEngine.ARModule.dll</HintPath>
+      <HintPath>C:\Games\SPT\SPT 41\SPT 41 Game\EscapeFromTarkov_Data\Managed\UnityEngine.ARModule.dll</HintPath>
     </Reference>
     <Reference Include="UnityEngine.AssetBundleModule">
-      <HintPath>C:\Games\SPT\SPT 4 DEV\EscapeFromTarkov_Data\Managed\UnityEngine.AssetBundleModule.dll</HintPath>
+      <HintPath>C:\Games\SPT\SPT 41\SPT 41 Game\EscapeFromTarkov_Data\Managed\UnityEngine.AssetBundleModule.dll</HintPath>
     </Reference>
     <Reference Include="UnityEngine.AudioModule">
-      <HintPath>C:\Games\SPT\SPT 4 DEV\EscapeFromTarkov_Data\Managed\UnityEngine.AudioModule.dll</HintPath>
+      <HintPath>C:\Games\SPT\SPT 41\SPT 41 Game\EscapeFromTarkov_Data\Managed\UnityEngine.AudioModule.dll</HintPath>
     </Reference>
     <Reference Include="UnityEngine.ClothModule">
-      <HintPath>C:\Games\SPT\SPT 4 DEV\EscapeFromTarkov_Data\Managed\UnityEngine.ClothModule.dll</HintPath>
+      <HintPath>C:\Games\SPT\SPT 41\SPT 41 Game\EscapeFromTarkov_Data\Managed\UnityEngine.ClothModule.dll</HintPath>
     </Reference>
     <Reference Include="UnityEngine.ClusterInputModule">
-      <HintPath>C:\Games\SPT\SPT 4 DEV\EscapeFromTarkov_Data\Managed\UnityEngine.ClusterInputModule.dll</HintPath>
+      <HintPath>C:\Games\SPT\SPT 41\SPT 41 Game\EscapeFromTarkov_Data\Managed\UnityEngine.ClusterInputModule.dll</HintPath>
     </Reference>
     <Reference Include="UnityEngine.ClusterRendererModule">
-      <HintPath>C:\Games\SPT\SPT 4 DEV\EscapeFromTarkov_Data\Managed\UnityEngine.ClusterRendererModule.dll</HintPath>
+      <HintPath>C:\Games\SPT\SPT 41\SPT 41 Game\EscapeFromTarkov_Data\Managed\UnityEngine.ClusterRendererModule.dll</HintPath>
     </Reference>
     <Reference Include="UnityEngine.ContentLoadModule">
-      <HintPath>C:\Games\SPT\SPT 4 DEV\EscapeFromTarkov_Data\Managed\UnityEngine.ContentLoadModule.dll</HintPath>
+      <HintPath>C:\Games\SPT\SPT 41\SPT 41 Game\EscapeFromTarkov_Data\Managed\UnityEngine.ContentLoadModule.dll</HintPath>
     </Reference>
     <Reference Include="UnityEngine.CoreModule">
-      <HintPath>C:\Games\SPT\SPT 4 DEV\EscapeFromTarkov_Data\Managed\UnityEngine.CoreModule.dll</HintPath>
+      <HintPath>C:\Games\SPT\SPT 41\SPT 41 Game\EscapeFromTarkov_Data\Managed\UnityEngine.CoreModule.dll</HintPath>
     </Reference>
     <Reference Include="UnityEngine.CrashReportingModule">
-      <HintPath>C:\Games\SPT\SPT 4 DEV\EscapeFromTarkov_Data\Managed\UnityEngine.CrashReportingModule.dll</HintPath>
+      <HintPath>C:\Games\SPT\SPT 41\SPT 41 Game\EscapeFromTarkov_Data\Managed\UnityEngine.CrashReportingModule.dll</HintPath>
     </Reference>
     <Reference Include="UnityEngine.DirectorModule">
-      <HintPath>C:\Games\SPT\SPT 4 DEV\EscapeFromTarkov_Data\Managed\UnityEngine.DirectorModule.dll</HintPath>
+      <HintPath>C:\Games\SPT\SPT 41\SPT 41 Game\EscapeFromTarkov_Data\Managed\UnityEngine.DirectorModule.dll</HintPath>
     </Reference>
     <Reference Include="UnityEngine.DSPGraphModule">
-      <HintPath>C:\Games\SPT\SPT 4 DEV\EscapeFromTarkov_Data\Managed\UnityEngine.DSPGraphModule.dll</HintPath>
+      <HintPath>C:\Games\SPT\SPT 41\SPT 41 Game\EscapeFromTarkov_Data\Managed\UnityEngine.DSPGraphModule.dll</HintPath>
     </Reference>
     <Reference Include="UnityEngine.GameCenterModule">
-      <HintPath>C:\Games\SPT\SPT 4 DEV\EscapeFromTarkov_Data\Managed\UnityEngine.GameCenterModule.dll</HintPath>
+      <HintPath>C:\Games\SPT\SPT 41\SPT 41 Game\EscapeFromTarkov_Data\Managed\UnityEngine.GameCenterModule.dll</HintPath>
     </Reference>
     <Reference Include="UnityEngine.GIModule">
-      <HintPath>C:\Games\SPT\SPT 4 DEV\EscapeFromTarkov_Data\Managed\UnityEngine.GIModule.dll</HintPath>
+      <HintPath>C:\Games\SPT\SPT 41\SPT 41 Game\EscapeFromTarkov_Data\Managed\UnityEngine.GIModule.dll</HintPath>
     </Reference>
     <Reference Include="UnityEngine.GridModule">
-      <HintPath>C:\Games\SPT\SPT 4 DEV\EscapeFromTarkov_Data\Managed\UnityEngine.GridModule.dll</HintPath>
+      <HintPath>C:\Games\SPT\SPT 41\SPT 41 Game\EscapeFromTarkov_Data\Managed\UnityEngine.GridModule.dll</HintPath>
     </Reference>
     <Reference Include="UnityEngine.HotReloadModule">
-      <HintPath>C:\Games\SPT\SPT 4 DEV\EscapeFromTarkov_Data\Managed\UnityEngine.HotReloadModule.dll</HintPath>
+      <HintPath>C:\Games\SPT\SPT 41\SPT 41 Game\EscapeFromTarkov_Data\Managed\UnityEngine.HotReloadModule.dll</HintPath>
     </Reference>
     <Reference Include="UnityEngine.ImageConversionModule">
-      <HintPath>C:\Games\SPT\SPT 4 DEV\EscapeFromTarkov_Data\Managed\UnityEngine.ImageConversionModule.dll</HintPath>
+      <HintPath>C:\Games\SPT\SPT 41\SPT 41 Game\EscapeFromTarkov_Data\Managed\UnityEngine.ImageConversionModule.dll</HintPath>
     </Reference>
     <Reference Include="UnityEngine.IMGUIModule">
-      <HintPath>C:\Games\SPT\SPT 4 DEV\EscapeFromTarkov_Data\Managed\UnityEngine.IMGUIModule.dll</HintPath>
+      <HintPath>C:\Games\SPT\SPT 41\SPT 41 Game\EscapeFromTarkov_Data\Managed\UnityEngine.IMGUIModule.dll</HintPath>
     </Reference>
     <Reference Include="UnityEngine.InputLegacyModule">
-      <HintPath>C:\Games\SPT\SPT 4 DEV\EscapeFromTarkov_Data\Managed\UnityEngine.InputLegacyModule.dll</HintPath>
+      <HintPath>C:\Games\SPT\SPT 41\SPT 41 Game\EscapeFromTarkov_Data\Managed\UnityEngine.InputLegacyModule.dll</HintPath>
     </Reference>
     <Reference Include="UnityEngine.InputModule">
-      <HintPath>C:\Games\SPT\SPT 4 DEV\EscapeFromTarkov_Data\Managed\UnityEngine.InputModule.dll</HintPath>
+      <HintPath>C:\Games\SPT\SPT 41\SPT 41 Game\EscapeFromTarkov_Data\Managed\UnityEngine.InputModule.dll</HintPath>
     </Reference>
     <Reference Include="UnityEngine.JSONSerializeModule">
-      <HintPath>C:\Games\SPT\SPT 4 DEV\EscapeFromTarkov_Data\Managed\UnityEngine.JSONSerializeModule.dll</HintPath>
+      <HintPath>C:\Games\SPT\SPT 41\SPT 41 Game\EscapeFromTarkov_Data\Managed\UnityEngine.JSONSerializeModule.dll</HintPath>
     </Reference>
     <Reference Include="UnityEngine.LocalizationModule">
-      <HintPath>C:\Games\SPT\SPT 4 DEV\EscapeFromTarkov_Data\Managed\UnityEngine.LocalizationModule.dll</HintPath>
+      <HintPath>C:\Games\SPT\SPT 41\SPT 41 Game\EscapeFromTarkov_Data\Managed\UnityEngine.LocalizationModule.dll</HintPath>
     </Reference>
     <Reference Include="UnityEngine.NVIDIAModule">
-      <HintPath>C:\Games\SPT\SPT 4 DEV\EscapeFromTarkov_Data\Managed\UnityEngine.NVIDIAModule.dll</HintPath>
+      <HintPath>C:\Games\SPT\SPT 41\SPT 41 Game\EscapeFromTarkov_Data\Managed\UnityEngine.NVIDIAModule.dll</HintPath>
     </Reference>
     <Reference Include="UnityEngine.ParticleSystemModule">
-      <HintPath>C:\Games\SPT\SPT 4 DEV\EscapeFromTarkov_Data\Managed\UnityEngine.ParticleSystemModule.dll</HintPath>
+      <HintPath>C:\Games\SPT\SPT 41\SPT 41 Game\EscapeFromTarkov_Data\Managed\UnityEngine.ParticleSystemModule.dll</HintPath>
     </Reference>
     <Reference Include="UnityEngine.PerformanceReportingModule">
-      <HintPath>C:\Games\SPT\SPT 4 DEV\EscapeFromTarkov_Data\Managed\UnityEngine.PerformanceReportingModule.dll</HintPath>
+      <HintPath>C:\Games\SPT\SPT 41\SPT 41 Game\EscapeFromTarkov_Data\Managed\UnityEngine.PerformanceReportingModule.dll</HintPath>
     </Reference>
     <Reference Include="UnityEngine.Physics2DModule">
-      <HintPath>C:\Games\SPT\SPT 4 DEV\EscapeFromTarkov_Data\Managed\UnityEngine.Physics2DModule.dll</HintPath>
+      <HintPath>C:\Games\SPT\SPT 41\SPT 41 Game\EscapeFromTarkov_Data\Managed\UnityEngine.Physics2DModule.dll</HintPath>
     </Reference>
     <Reference Include="UnityEngine.PhysicsModule">
-      <HintPath>C:\Games\SPT\SPT 4 DEV\EscapeFromTarkov_Data\Managed\UnityEngine.PhysicsModule.dll</HintPath>
+      <HintPath>C:\Games\SPT\SPT 41\SPT 41 Game\EscapeFromTarkov_Data\Managed\UnityEngine.PhysicsModule.dll</HintPath>
     </Reference>
     <Reference Include="UnityEngine.ProfilerModule">
-      <HintPath>C:\Games\SPT\SPT 4 DEV\EscapeFromTarkov_Data\Managed\UnityEngine.ProfilerModule.dll</HintPath>
+      <HintPath>C:\Games\SPT\SPT 41\SPT 41 Game\EscapeFromTarkov_Data\Managed\UnityEngine.ProfilerModule.dll</HintPath>
     </Reference>
     <Reference Include="UnityEngine.PropertiesModule">
-      <HintPath>C:\Games\SPT\SPT 4 DEV\EscapeFromTarkov_Data\Managed\UnityEngine.PropertiesModule.dll</HintPath>
+      <HintPath>C:\Games\SPT\SPT 41\SPT 41 Game\EscapeFromTarkov_Data\Managed\UnityEngine.PropertiesModule.dll</HintPath>
     </Reference>
     <Reference Include="UnityEngine.RuntimeInitializeOnLoadManagerInitializerModule">
-      <HintPath>C:\Games\SPT\SPT 4 DEV\EscapeFromTarkov_Data\Managed\UnityEngine.RuntimeInitializeOnLoadManagerInitializerModule.dll</HintPath>
+      <HintPath>C:\Games\SPT\SPT 41\SPT 41 Game\EscapeFromTarkov_Data\Managed\UnityEngine.RuntimeInitializeOnLoadManagerInitializerModule.dll</HintPath>
     </Reference>
     <Reference Include="UnityEngine.ScreenCaptureModule">
-      <HintPath>C:\Games\SPT\SPT 4 DEV\EscapeFromTarkov_Data\Managed\UnityEngine.ScreenCaptureModule.dll</HintPath>
+      <HintPath>C:\Games\SPT\SPT 41\SPT 41 Game\EscapeFromTarkov_Data\Managed\UnityEngine.ScreenCaptureModule.dll</HintPath>
     </Reference>
     <Reference Include="UnityEngine.SharedInternalsModule">
-      <HintPath>C:\Games\SPT\SPT 4 DEV\EscapeFromTarkov_Data\Managed\UnityEngine.SharedInternalsModule.dll</HintPath>
+      <HintPath>C:\Games\SPT\SPT 41\SPT 41 Game\EscapeFromTarkov_Data\Managed\UnityEngine.SharedInternalsModule.dll</HintPath>
     </Reference>
     <Reference Include="UnityEngine.SpriteMaskModule">
-      <HintPath>C:\Games\SPT\SPT 4 DEV\EscapeFromTarkov_Data\Managed\UnityEngine.SpriteMaskModule.dll</HintPath>
+      <HintPath>C:\Games\SPT\SPT 41\SPT 41 Game\EscapeFromTarkov_Data\Managed\UnityEngine.SpriteMaskModule.dll</HintPath>
     </Reference>
     <Reference Include="UnityEngine.SpriteShapeModule">
-      <HintPath>C:\Games\SPT\SPT 4 DEV\EscapeFromTarkov_Data\Managed\UnityEngine.SpriteShapeModule.dll</HintPath>
+      <HintPath>C:\Games\SPT\SPT 41\SPT 41 Game\EscapeFromTarkov_Data\Managed\UnityEngine.SpriteShapeModule.dll</HintPath>
     </Reference>
     <Reference Include="UnityEngine.StreamingModule">
-      <HintPath>C:\Games\SPT\SPT 4 DEV\EscapeFromTarkov_Data\Managed\UnityEngine.StreamingModule.dll</HintPath>
+      <HintPath>C:\Games\SPT\SPT 41\SPT 41 Game\EscapeFromTarkov_Data\Managed\UnityEngine.StreamingModule.dll</HintPath>
     </Reference>
     <Reference Include="UnityEngine.SubstanceModule">
-      <HintPath>C:\Games\SPT\SPT 4 DEV\EscapeFromTarkov_Data\Managed\UnityEngine.SubstanceModule.dll</HintPath>
+      <HintPath>C:\Games\SPT\SPT 41\SPT 41 Game\EscapeFromTarkov_Data\Managed\UnityEngine.SubstanceModule.dll</HintPath>
     </Reference>
     <Reference Include="UnityEngine.SubsystemsModule">
-      <HintPath>C:\Games\SPT\SPT 4 DEV\EscapeFromTarkov_Data\Managed\UnityEngine.SubsystemsModule.dll</HintPath>
+      <HintPath>C:\Games\SPT\SPT 41\SPT 41 Game\EscapeFromTarkov_Data\Managed\UnityEngine.SubsystemsModule.dll</HintPath>
     </Reference>
     <Reference Include="UnityEngine.TerrainModule">
-      <HintPath>C:\Games\SPT\SPT 4 DEV\EscapeFromTarkov_Data\Managed\UnityEngine.TerrainModule.dll</HintPath>
+      <HintPath>C:\Games\SPT\SPT 41\SPT 41 Game\EscapeFromTarkov_Data\Managed\UnityEngine.TerrainModule.dll</HintPath>
     </Reference>
     <Reference Include="UnityEngine.TerrainPhysicsModule">
-      <HintPath>C:\Games\SPT\SPT 4 DEV\EscapeFromTarkov_Data\Managed\UnityEngine.TerrainPhysicsModule.dll</HintPath>
+      <HintPath>C:\Games\SPT\SPT 41\SPT 41 Game\EscapeFromTarkov_Data\Managed\UnityEngine.TerrainPhysicsModule.dll</HintPath>
     </Reference>
     <Reference Include="UnityEngine.TextCoreFontEngineModule">
-      <HintPath>C:\Games\SPT\SPT 4 DEV\EscapeFromTarkov_Data\Managed\UnityEngine.TextCoreFontEngineModule.dll</HintPath>
+      <HintPath>C:\Games\SPT\SPT 41\SPT 41 Game\EscapeFromTarkov_Data\Managed\UnityEngine.TextCoreFontEngineModule.dll</HintPath>
     </Reference>
     <Reference Include="UnityEngine.TextCoreTextEngineModule">
-      <HintPath>C:\Games\SPT\SPT 4 DEV\EscapeFromTarkov_Data\Managed\UnityEngine.TextCoreTextEngineModule.dll</HintPath>
+      <HintPath>C:\Games\SPT\SPT 41\SPT 41 Game\EscapeFromTarkov_Data\Managed\UnityEngine.TextCoreTextEngineModule.dll</HintPath>
     </Reference>
     <Reference Include="UnityEngine.TextRenderingModule">
-      <HintPath>C:\Games\SPT\SPT 4 DEV\EscapeFromTarkov_Data\Managed\UnityEngine.TextRenderingModule.dll</HintPath>
+      <HintPath>C:\Games\SPT\SPT 41\SPT 41 Game\EscapeFromTarkov_Data\Managed\UnityEngine.TextRenderingModule.dll</HintPath>
     </Reference>
     <Reference Include="UnityEngine.TilemapModule">
-      <HintPath>C:\Games\SPT\SPT 4 DEV\EscapeFromTarkov_Data\Managed\UnityEngine.TilemapModule.dll</HintPath>
+      <HintPath>C:\Games\SPT\SPT 41\SPT 41 Game\EscapeFromTarkov_Data\Managed\UnityEngine.TilemapModule.dll</HintPath>
     </Reference>
     <Reference Include="UnityEngine.TLSModule">
-      <HintPath>C:\Games\SPT\SPT 4 DEV\EscapeFromTarkov_Data\Managed\UnityEngine.TLSModule.dll</HintPath>
+      <HintPath>C:\Games\SPT\SPT 41\SPT 41 Game\EscapeFromTarkov_Data\Managed\UnityEngine.TLSModule.dll</HintPath>
     </Reference>
     <Reference Include="UnityEngine.UI">
-      <HintPath>C:\Games\SPT\SPT 4 DEV\EscapeFromTarkov_Data\Managed\UnityEngine.UI.dll</HintPath>
+      <HintPath>C:\Games\SPT\SPT 41\SPT 41 Game\EscapeFromTarkov_Data\Managed\UnityEngine.UI.dll</HintPath>
     </Reference>
     <Reference Include="UnityEngine.UIElementsModule">
-      <HintPath>C:\Games\SPT\SPT 4 DEV\EscapeFromTarkov_Data\Managed\UnityEngine.UIElementsModule.dll</HintPath>
+      <HintPath>C:\Games\SPT\SPT 41\SPT 41 Game\EscapeFromTarkov_Data\Managed\UnityEngine.UIElementsModule.dll</HintPath>
     </Reference>
     <Reference Include="UnityEngine.UIModule">
-      <HintPath>C:\Games\SPT\SPT 4 DEV\EscapeFromTarkov_Data\Managed\UnityEngine.UIModule.dll</HintPath>
+      <HintPath>C:\Games\SPT\SPT 41\SPT 41 Game\EscapeFromTarkov_Data\Managed\UnityEngine.UIModule.dll</HintPath>
     </Reference>
     <Reference Include="UnityEngine.UmbraModule">
-      <HintPath>C:\Games\SPT\SPT 4 DEV\EscapeFromTarkov_Data\Managed\UnityEngine.UmbraModule.dll</HintPath>
+      <HintPath>C:\Games\SPT\SPT 41\SPT 41 Game\EscapeFromTarkov_Data\Managed\UnityEngine.UmbraModule.dll</HintPath>
     </Reference>
     <Reference Include="UnityEngine.UnityAnalyticsCommonModule">
-      <HintPath>C:\Games\SPT\SPT 4 DEV\EscapeFromTarkov_Data\Managed\UnityEngine.UnityAnalyticsCommonModule.dll</HintPath>
+      <HintPath>C:\Games\SPT\SPT 41\SPT 41 Game\EscapeFromTarkov_Data\Managed\UnityEngine.UnityAnalyticsCommonModule.dll</HintPath>
     </Reference>
     <Reference Include="UnityEngine.UnityAnalyticsModule">
-      <HintPath>C:\Games\SPT\SPT 4 DEV\EscapeFromTarkov_Data\Managed\UnityEngine.UnityAnalyticsModule.dll</HintPath>
+      <HintPath>C:\Games\SPT\SPT 41\SPT 41 Game\EscapeFromTarkov_Data\Managed\UnityEngine.UnityAnalyticsModule.dll</HintPath>
     </Reference>
     <Reference Include="UnityEngine.UnityConnectModule">
-      <HintPath>C:\Games\SPT\SPT 4 DEV\EscapeFromTarkov_Data\Managed\UnityEngine.UnityConnectModule.dll</HintPath>
+      <HintPath>C:\Games\SPT\SPT 41\SPT 41 Game\EscapeFromTarkov_Data\Managed\UnityEngine.UnityConnectModule.dll</HintPath>
     </Reference>
     <Reference Include="UnityEngine.UnityCurlModule">
-      <HintPath>C:\Games\SPT\SPT 4 DEV\EscapeFromTarkov_Data\Managed\UnityEngine.UnityCurlModule.dll</HintPath>
+      <HintPath>C:\Games\SPT\SPT 41\SPT 41 Game\EscapeFromTarkov_Data\Managed\UnityEngine.UnityCurlModule.dll</HintPath>
     </Reference>
     <Reference Include="UnityEngine.UnityTestProtocolModule">
-      <HintPath>C:\Games\SPT\SPT 4 DEV\EscapeFromTarkov_Data\Managed\UnityEngine.UnityTestProtocolModule.dll</HintPath>
+      <HintPath>C:\Games\SPT\SPT 41\SPT 41 Game\EscapeFromTarkov_Data\Managed\UnityEngine.UnityTestProtocolModule.dll</HintPath>
     </Reference>
     <Reference Include="UnityEngine.UnityWebRequestAssetBundleModule">
-      <HintPath>C:\Games\SPT\SPT 4 DEV\EscapeFromTarkov_Data\Managed\UnityEngine.UnityWebRequestAssetBundleModule.dll</HintPath>
+      <HintPath>C:\Games\SPT\SPT 41\SPT 41 Game\EscapeFromTarkov_Data\Managed\UnityEngine.UnityWebRequestAssetBundleModule.dll</HintPath>
     </Reference>
     <Reference Include="UnityEngine.UnityWebRequestAudioModule">
-      <HintPath>C:\Games\SPT\SPT 4 DEV\EscapeFromTarkov_Data\Managed\UnityEngine.UnityWebRequestAudioModule.dll</HintPath>
+      <HintPath>C:\Games\SPT\SPT 41\SPT 41 Game\EscapeFromTarkov_Data\Managed\UnityEngine.UnityWebRequestAudioModule.dll</HintPath>
     </Reference>
     <Reference Include="UnityEngine.UnityWebRequestModule">
-      <HintPath>C:\Games\SPT\SPT 4 DEV\EscapeFromTarkov_Data\Managed\UnityEngine.UnityWebRequestModule.dll</HintPath>
+      <HintPath>C:\Games\SPT\SPT 41\SPT 41 Game\EscapeFromTarkov_Data\Managed\UnityEngine.UnityWebRequestModule.dll</HintPath>
     </Reference>
     <Reference Include="UnityEngine.UnityWebRequestTextureModule">
-      <HintPath>C:\Games\SPT\SPT 4 DEV\EscapeFromTarkov_Data\Managed\UnityEngine.UnityWebRequestTextureModule.dll</HintPath>
+      <HintPath>C:\Games\SPT\SPT 41\SPT 41 Game\EscapeFromTarkov_Data\Managed\UnityEngine.UnityWebRequestTextureModule.dll</HintPath>
     </Reference>
     <Reference Include="UnityEngine.UnityWebRequestWWWModule">
-      <HintPath>C:\Games\SPT\SPT 4 DEV\EscapeFromTarkov_Data\Managed\UnityEngine.UnityWebRequestWWWModule.dll</HintPath>
+      <HintPath>C:\Games\SPT\SPT 41\SPT 41 Game\EscapeFromTarkov_Data\Managed\UnityEngine.UnityWebRequestWWWModule.dll</HintPath>
     </Reference>
     <Reference Include="UnityEngine.VehiclesModule">
-      <HintPath>C:\Games\SPT\SPT 4 DEV\EscapeFromTarkov_Data\Managed\UnityEngine.VehiclesModule.dll</HintPath>
+      <HintPath>C:\Games\SPT\SPT 41\SPT 41 Game\EscapeFromTarkov_Data\Managed\UnityEngine.VehiclesModule.dll</HintPath>
     </Reference>
     <Reference Include="UnityEngine.VFXModule">
-      <HintPath>C:\Games\SPT\SPT 4 DEV\EscapeFromTarkov_Data\Managed\UnityEngine.VFXModule.dll</HintPath>
+      <HintPath>C:\Games\SPT\SPT 41\SPT 41 Game\EscapeFromTarkov_Data\Managed\UnityEngine.VFXModule.dll</HintPath>
     </Reference>
     <Reference Include="UnityEngine.VideoModule">
-      <HintPath>C:\Games\SPT\SPT 4 DEV\EscapeFromTarkov_Data\Managed\UnityEngine.VideoModule.dll</HintPath>
+      <HintPath>C:\Games\SPT\SPT 41\SPT 41 Game\EscapeFromTarkov_Data\Managed\UnityEngine.VideoModule.dll</HintPath>
     </Reference>
     <Reference Include="UnityEngine.VirtualTexturingModule">
-      <HintPath>C:\Games\SPT\SPT 4 DEV\EscapeFromTarkov_Data\Managed\UnityEngine.VirtualTexturingModule.dll</HintPath>
+      <HintPath>C:\Games\SPT\SPT 41\SPT 41 Game\EscapeFromTarkov_Data\Managed\UnityEngine.VirtualTexturingModule.dll</HintPath>
     </Reference>
     <Reference Include="UnityEngine.VRModule">
-      <HintPath>C:\Games\SPT\SPT 4 DEV\EscapeFromTarkov_Data\Managed\UnityEngine.VRModule.dll</HintPath>
+      <HintPath>C:\Games\SPT\SPT 41\SPT 41 Game\EscapeFromTarkov_Data\Managed\UnityEngine.VRModule.dll</HintPath>
     </Reference>
     <Reference Include="UnityEngine.WindModule">
-      <HintPath>C:\Games\SPT\SPT 4 DEV\EscapeFromTarkov_Data\Managed\UnityEngine.WindModule.dll</HintPath>
+      <HintPath>C:\Games\SPT\SPT 41\SPT 41 Game\EscapeFromTarkov_Data\Managed\UnityEngine.WindModule.dll</HintPath>
     </Reference>
     <Reference Include="UnityEngine.XRModule">
-      <HintPath>C:\Games\SPT\SPT 4 DEV\EscapeFromTarkov_Data\Managed\UnityEngine.XRModule.dll</HintPath>
+      <HintPath>C:\Games\SPT\SPT 41\SPT 41 Game\EscapeFromTarkov_Data\Managed\UnityEngine.XRModule.dll</HintPath>
     </Reference>
     <Reference Include="websocket-sharp">
-      <HintPath>C:\Games\SPT\SPT 4 DEV\EscapeFromTarkov_Data\Managed\websocket-sharp.dll</HintPath>
+      <HintPath>C:\Games\SPT\SPT 41\SPT 41 Game\EscapeFromTarkov_Data\Managed\websocket-sharp.dll</HintPath>
     </Reference>
     <Reference Include="where-allocations">
-      <HintPath>C:\Games\SPT\SPT 4 DEV\EscapeFromTarkov_Data\Managed\where-allocations.dll</HintPath>
+      <HintPath>C:\Games\SPT\SPT 41\SPT 41 Game\EscapeFromTarkov_Data\Managed\where-allocations.dll</HintPath>
     </Reference>
   </ItemGroup>
   <ItemGroup>
@@ -545,4 +546,23 @@
     <Compile Include="Properties\AssemblyInfo.cs"/>
   </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets"/>
+
+  <!-- Build script-->
+  <Target Name="CleanUnwantedFiles" AfterTargets="Build">
+    <ItemGroup>
+      <UnwantedFiles Include="$(OutputPath)*.pdb; $(OutputPath)*.deps.json; $(OutputPath)*.dll" Exclude="$(OutputPath)dk.SeparateHostility.dll" />
+    </ItemGroup>
+    <Delete Files="@(UnwantedFiles)" />
+  </Target>
+  <Target Name="CopyBuildOutput" AfterTargets="CleanUnwantedFiles">
+    <MakeDir Directories="$(ReleaseOutputDir)" />
+    <ItemGroup>
+      <RemainingFiles Include="$(OutputPath)**\*" />
+    </ItemGroup>
+    <Copy
+      SourceFiles="@(RemainingFiles)"
+      DestinationFiles="@(RemainingFiles->'$(ReleaseOutputDir)%(RecursiveDir)%(Filename)%(Extension)')"
+    />
+  </Target>
+
 </Project>

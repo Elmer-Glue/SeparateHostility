@@ -105,7 +105,7 @@ internal class SetHostilityPatch
             newBot.BotsGroup.AddEnemy(bot, EBotEnemyCause.initial);
         }
 
-        foreach (var sameGroupMember in newBot.BotsGroup.Members) {
+        foreach (var sameGroupMember in newBot.BotsGroup._members) {
             newBot.BotsGroup.RemoveEnemy(sameGroupMember);
         }
     }

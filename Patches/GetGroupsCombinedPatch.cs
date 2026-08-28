@@ -8,8 +8,8 @@ namespace SeparateHostility.Patches;
 internal class GetGroupsCombinedPatch
 {
     [HarmonyPostfix]
-    [HarmonyPatch(typeof(GClass575), nameof(GClass575.GetGroups))]
-    internal static void OnGetGroups(GClass575 __instance, HashSet<BotsGroup> __result)
+    [HarmonyPatch(typeof(BotZoneGroups), nameof(BotZoneGroups.GetGroups))]
+    internal static void OnGetGroups(BotZoneGroups __instance, HashSet<BotsGroup> __result)
     {
         if (__instance is BotsGroupManager manager) {
             __result.UnionWith(manager._spawnGroups.Values);

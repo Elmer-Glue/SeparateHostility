@@ -2,7 +2,7 @@
 
 namespace SeparateHostility.Extensions;
 
-internal class BotsGroupManager : GClass575
+internal class BotsGroupManager : BotZoneGroups
 {
     internal readonly Dictionary<BotSpawnParams, BotsGroup> _spawnGroups = [];
 }
