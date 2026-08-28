@@ -8,11 +8,11 @@ internal class ModInfo
 {
     internal const string Guid = "dk.sptplugins.separatehostility";
     internal const string Name = "Separate Hostility";
-    internal const string Version = "2.0.0";
+    internal const string Version = "3.0.0";
 }
 
 [BepInPlugin(ModInfo.Guid, ModInfo.Name, ModInfo.Version)]
-[BepInDependency("com.SPT.custom", "4.0.13")]
+[BepInDependency("com.SPT.custom", "4.1.3")]
 public class ShMod : BaseUnityPlugin
 {
     private static ShMod? _instance;
